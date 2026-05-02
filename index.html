@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>TG Terminal Cloud</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* FIX FONT RENDER */
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+
+  background: linear-gradient(to bottom, #eef2f7, #e5eaf1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 460px;
+  width: 92%;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+/* HEADER */
+.logo img {
+  height: 68px;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin: 0;
+  letter-spacing: -0.2px;
+}
+
+p {
+  font-size: 14px;
+  color: #64748b;
+  margin: 6px 0 22px;
+}
+
+/* GRID */
+.apps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+/* CARD */
+.app-card {
+  padding: 18px 12px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #f9fbff, #f1f5ff);
+  border: 1px solid #e2e8f0;
+
+  text-decoration: none;
+  color: #1e293b;
+
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* HOVER */
+.app-card:hover {
+  transform: translateY(-4px) scale(1.01);
+  background: linear-gradient(180deg, #eef4ff, #e0ebff);
+  border-color: #c7d2fe;
+  box-shadow: 0 14px 28px rgba(30,64,175,0.15);
+}
+
+/* ICON */
+.app-card img {
+  height: 42px;
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.app-title {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.1px;
+}
+
+.app-sub {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* SECONDARY */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.card {
+  padding: 14px;
+  border-radius: 12px;
+  background: #f4f7fb;
+  border: 1px solid #e2e8f0;
+  font-size: 13px;
+  color: #475569;
+  position: relative;
+}
+
+.card span {
+  display: block;
+  font-size: 11px;
+  margin-top: 4px;
+  color: #94a3b8;
+}
+
+.tag {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 10px;
+  background: #e2e8f0;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 24px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  h1 { font-size: 18px; }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<div class="logo">
+  <img src="logo.png">
+</div>
+
+<h1>Trường Giang Terminal Cloud</h1>
+<p>Cổng truy cập hệ thống nội bộ</p>
+
+<div class="apps">
+
+<a class="app-card" href="https://nhuaduong.sharepoint.com">
+  <img src="sharepoint.png">
+  <div class="app-title">SharePoint</div>
+  <div class="app-sub">Tài liệu nội bộ</div>
+</a>
+
+<a class="app-card" href="https://outlook.cloud.microsoft/mail/">
+  <img src="outlook.png">
+  <div class="app-title">Outlook</div>
+  <div class="app-sub">Web email</div>
+</a>
+
+<a class="app-card" href="#">
+  <img src="powerbi.png">
+  <div class="app-title">Báo cáo</div>
+  <div class="app-sub">Power BI Fabric</div>
+</a>
+
+<a class="app-card" href="https://teams.microsoft.com">
+  <img src="teams.png">
+  <div class="app-title">Hỗ trợ IT</div>
+  <div class="app-sub">Teams Helpdesk</div>
+</a>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+🏢 ERP
+<span>Quản lý doanh nghiệp</span>
+<div class="tag">Soon</div>
+</div>
+
+<div class="card">
+⚙️ Công cụ khác
+<span>Đang cập nhật</span>
+<div class="tag">Soon</div>
+</div>
+
+</div>
+
+<div class="footer">© TG Terminal</div>
+
+</div>
+</body>
+</html>
